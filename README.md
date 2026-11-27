@@ -165,6 +165,8 @@ Measured with `go test -run '^$' -bench . -benchmem ./pkg/extractor` on an Intel
 | `FloodFill` (346×330 RGBA) | 7.0 ms | 4 allocs, 1.38 MB |
 | `DetectLoop` (150 frames, 64×64) | 173 ms | 1 alloc, 640 B |
 
+Full 31-sample table: [`docs/results.md`](docs/results.md).
+
 ### Sample detections
 
 | Sample | BBox | Centre | Loop |
