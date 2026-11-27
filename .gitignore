@@ -1,0 +1,15 @@
+# binaries
+/ttsticker
+/dist/
+
+# local media and generated outputs
+/ejemplos/
+/nuevos-test/
+/salidas/
+*.webm
+
+# OS / editor noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
